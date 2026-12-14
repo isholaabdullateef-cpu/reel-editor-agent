@@ -1,0 +1,16 @@
+{
+  "name": "reel-editor-agent",
+  "owner": {
+    "name": "isholaabdullateef-cpu"
+  },
+  "metadata": {
+    "description": "A beginner-friendly video editor agent for Claude Code: setup plus ready-made edit styles for Reels, TikTok and Shorts."
+  },
+  "plugins": [
+    {
+      "name": "reel-editor",
+      "source": "./",
+      "description": "Video editor agent: setup plus ready-made edit styles for Reels, TikTok and Shorts."
+    }
+  ]
+}

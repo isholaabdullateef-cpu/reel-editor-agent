@@ -1,0 +1,19 @@
+{
+  "name": "reel-editor",
+  "version": "0.1.0",
+  "description": "A beginner-friendly video editor agent for Claude Code: one-command setup (Mac, Windows, phone) and ready-made edit styles for Instagram Reels, TikTok and Shorts (talking head, podcast, interview, B-roll, trial reels) with quality checks.",
+  "author": {
+    "name": "isholaabdullateef-cpu"
+  },
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "reels",
+    "instagram",
+    "tiktok",
+    "shorts",
+    "editing",
+    "ffmpeg",
+    "captions"
+  ]
+}
